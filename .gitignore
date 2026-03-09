@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+credentials.json
+token.json
+
+# Temp / intermediate files
+.tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Node (if applicable)
+node_modules/
